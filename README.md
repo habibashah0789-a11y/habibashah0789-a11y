@@ -14,22 +14,21 @@
 
 ---
 
-## 👩‍💻 About Me
+##  About Me
 
 I'm a third-semester BS Software Engineering student at the **University of Engineering and Technology (UET), Peshawar**. I like turning ideas into working apps, especially ones that solve real problems for real people.
 
 Right now I'm focused on cross-platform mobile development with **Flutter**, and I'm slowly growing into AI, cybersecurity and software quality. I'm also thinking about the startup side of tech, and where I want to take that.
 
-- 🎓 Studying Software Engineering at UET Peshawar
-- 📱 Building cross-platform apps with Flutter, Dart, Firebase and Supabase
-- 🤖 Exploring AI, Generative AI and Prompt Engineering
-- 🔐 Interested in Cybersecurity and Software Quality Assurance
-- 🚀 Exploring tech entrepreneurship and software startups
-- 🌱 Always learning, always building
+-  Studying Software Engineering at UET Peshawar
+-  Building cross-platform apps with Flutter, Dart, Firebase and Supabase
+-  Exploring AI, Generative AI and Prompt Engineering
+-  Interested in Cybersecurity and Software Quality Assurance
+-  Exploring tech entrepreneurship and software startups
+-  Always learning, always building
 
 ---
-
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Languages**
 
@@ -66,9 +65,9 @@ Right now I'm focused on cross-platform mobile development with **Flutter**, and
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 🎓 Quaid Academy: Educational Management App
+###  Quaid Academy: Educational Management App
 A Flutter app built to manage academy operations and student services.
 
 - Student and admin features with role-based flows
@@ -78,7 +77,7 @@ A Flutter app built to manage academy operations and student services.
 
 `Flutter` `Dart` `Firebase` `Supabase`
 
-### 📝 Personal Notes App
+###  Personal Notes App
 A clean notes app built to practice structured, scalable Flutter architecture.
 
 - State management with **Riverpod**
@@ -90,7 +89,7 @@ A clean notes app built to practice structured, scalable Flutter architecture.
 
 ---
 
-## 📚 Courses & Training
+##  Courses & Training
 
 - AI Essentials
 - Prompt Engineering
@@ -102,7 +101,7 @@ A clean notes app built to practice structured, scalable Flutter architecture.
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
@@ -115,7 +114,7 @@ A clean notes app built to practice structured, scalable Flutter architecture.
 
 ---
 
-## 🌐 Let's Connect
+##  Let's Connect
 
 I'm always happy to connect with developers, mentors and anyone interested in software and emerging tech.
 
@@ -136,6 +135,6 @@ I'm always happy to connect with developers, mentors and anyone interested in so
 
 *"Learn continuously, build meaningfully, and create technology that makes a difference."*
 
-⭐ Thanks for stopping by!
+ Thanks for stopping by!
 
 </div>
